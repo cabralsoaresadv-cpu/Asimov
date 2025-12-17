@@ -5,7 +5,7 @@ import streamlit as st
 
 
 AGENT_ID = "agente_pdf"
-ENDPOINT = f"http://localhost:7777/agents/{AGENT_ID}/runs"
+ENDPOINT = f"https://asimov-api-li4y.onrender.com/{AGENT_ID}/runs"
 
 
 # 2 - Conexão com o AGNO
